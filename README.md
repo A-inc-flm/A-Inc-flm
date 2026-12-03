@@ -1,16 +1,22 @@
-## Hi there 👋
+## trogfut / software engineering & musician 👋
 
-<!--
-**A-inc-flm/A-Inc-flm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 1st-year student at OmSTU, Software Engineering (TOP-IT).
+🔍 Looking for my first practical training — still building the fundamentals and want to apply them in a real project.
 
-Here are some ideas to get you started:
+## Stack
+C++ • Python • Godot • Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Products
+
+### 🎮 Untitled Card Game
+Godot prototype, card roguelike. 
+Done: main menu, settings, room-based level, battle scene, element mechanic, chest, forge.
+
+### 🧱 Tetris C++
+Console Tetris: pieces, rotation, line clears, score.
+
+### 🏓 Pong PyGame 
+Pong: ball, paddles, collisions, score.
+
+## Contacts
+Telegram: @trogfut | Email: casapetrov30@gmail.com
