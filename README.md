@@ -1,6 +1,6 @@
 ## trogfut / software engineering & musician 👋
 
-🎓 Student at OmSTU, Software Engineering (TOP-IT).
+🎓 1-st year student at OmSTU, Software Engineering (TOP-IT).
 🔍 Looking for my first practical training — still building the fundamentals and want to apply them in a real project.
 
 ## Stack
